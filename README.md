@@ -7,6 +7,9 @@
 
 **▶ Live demo: [adham-abdalla.github.io/benefits-assistant-rag](https://adham-abdalla.github.io/benefits-assistant-rag/)** (runs in your browser; no key needed)
 
+![Benefits Assistant answering a question with a confidence label and the cited booklet passage](docs/img/demo.webp)
+<sub>Screenshot of the live demo: the answer, its confidence, and the source passage it was grounded in.</sub>
+
 An assistant that answers employee questions about a group benefits booklet. It **only answers from the booklet**, **cites the sections it used**, **says "not found" instead of guessing**, and **logs every decision** so automated answers can be reviewed. A built-in evaluation suite measures quality on every change.
 
 > *"How much do I get for new glasses?"* → "Eyeglasses or contact lenses are covered up to $250 every 24 months per person…" **[vision-care]**
